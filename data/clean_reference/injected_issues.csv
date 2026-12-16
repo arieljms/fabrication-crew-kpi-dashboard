@@ -1,0 +1,8 @@
+record_id,issue
+R0154,team_id written in lower case
+R0131,team_id with space instead of hyphen and trailing space
+R0035,output_qty stored as text with decimal comma
+R0018,regular_hours stored as text with decimal comma
+R0073,output_qty empty (true value only in clean_reference)
+R0126,"overtime_hours 10x too big (decimal slip), above 18 h per person"
+R0110,exact duplicate row

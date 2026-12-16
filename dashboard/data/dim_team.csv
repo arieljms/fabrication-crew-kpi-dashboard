@@ -1,0 +1,7 @@
+team_id,discipline,supervisor,headcount,unit
+PIPE-1,PIPE,Supervisor A,12,DI
+PIPE-2,PIPE,Supervisor B,10,DI
+STR-1,STRUCTURAL,Supervisor C,14,TON
+STR-2,STRUCTURAL,Supervisor D,11,TON
+PNT-1,PAINTING,Supervisor E,8,M2
+PNT-2,PAINTING,Supervisor F,9,M2

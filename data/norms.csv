@@ -1,0 +1,4 @@
+discipline,unit,norm_hours_per_unit,source_note
+PIPE,DI,0.74,"ASSUMPTION. 32.5 DI per welder per day = midpoint of 25-40 (FACT, EPCLand). Assume 3 people per welder (welder + fitter + helper): 3 x 8 / 32.5 = 0.74 person-hours per DI"
+STRUCTURAL,TON,30.0,ASSUMPTION. One fixed number; public norms vary a lot with complexity
+PAINTING,M2,0.45,ASSUMPTION. One fixed number for blasting + painting

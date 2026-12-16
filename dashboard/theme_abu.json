@@ -1,0 +1,16 @@
+{
+  "name": "Abu-abu KPI (sama dengan workbook Excel)",
+  "dataColors": ["#000000", "#767676", "#BFBFBF", "#404040", "#969696", "#D9D9D9", "#6E6E6E", "#9C0006"],
+  "background": "#FFFFFF",
+  "foreground": "#000000",
+  "tableAccent": "#000000",
+  "good": "#006100",
+  "neutral": "#9C5700",
+  "bad": "#9C0006",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Calibri", "color": "#000000" },
+    "title": { "fontSize": 14, "fontFace": "Calibri", "fontWeight": "bold", "color": "#000000" },
+    "header": { "fontSize": 11, "fontFace": "Calibri", "fontWeight": "bold", "color": "#000000" },
+    "label": { "fontSize": 11, "fontFace": "Calibri", "color": "#000000" }
+  }
+}
